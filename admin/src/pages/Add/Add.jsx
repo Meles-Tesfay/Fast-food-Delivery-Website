@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Add.css";
 import axios from "axios";
 import { assets } from "../../assets/assets";
@@ -24,6 +25,7 @@ const Add = ({ url }) => {
       }
     } catch (error) {
       console.log("Error fetching categories", error);
+      toast.error("Error loading categories");
     }
   };
 
@@ -131,6 +133,11 @@ const Add = ({ url }) => {
                 <option key={index} value={cat.name}>{cat.name}</option>
               ))}
             </select>
+            {categories.length === 0 && (
+              <p className="error-message" style={{color: "tomato", fontSize: "14px", marginTop: "5px"}}>
+                No categories found. <Link to="/add-category" style={{textDecoration: "underline"}}>Add one here</Link>
+              </p>
+            )}
           </div>
           <div className="add-price flex-col">
             <p>Product price</p>
@@ -145,8 +152,8 @@ const Add = ({ url }) => {
           </div>
         </div>
 
-        <button type="submit" className="add-btn">
-          ADD
+      <button type="submit" className="add-btn" disabled={categories.length === 0}>
+           ADD
         </button>
       </form>
     </div>

@@ -2,6 +2,7 @@ import React, { useContext } from "react";
 import "./Footer.css";
 import { assets } from "../../assets/assets";
 import { StoreContext } from "../../context/StoreContext";
+import LogoText from "../Navbar/LogoText";
 
 const Footer = () => {
   const { settings } = useContext(StoreContext);
@@ -10,7 +11,7 @@ const Footer = () => {
     <div className="footer" id="footer">
       <div className="footer-content">
         <div className="footer-content-left">
-          <img src={assets.logo} alt="logo" className="footer-logo" />
+          <LogoText />
           <p>{settings.aboutContent}</p>
           <div className="footer-social-icons">
             <a href={settings.facebook || "#"} target="_blank" rel="noopener noreferrer">
@@ -56,7 +57,7 @@ const Footer = () => {
       </div>
       <hr />
       <p className="footer-copyright">
-        © {new Date().getFullYear()} Mente's Delivery. All rights reserved.
+        © {new Date().getFullYear()} Meles Fastfood. All rights reserved.
       </p>
     </div>
   );

@@ -12,8 +12,15 @@
 }
 
 .navbar .logo {
-    width: 182px;
+    width: 195px;
     cursor: pointer;
+    transition: var(--transition);
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .logo:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
 }
 
 .navbar .profile {

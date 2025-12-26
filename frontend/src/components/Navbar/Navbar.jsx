@@ -4,6 +4,7 @@ import { assets } from "../../assets/assets";
 import { Link, useNavigate } from "react-router-dom";
 import { StoreContext } from "../../context/StoreContext";
 
+
 const Navbar = ({ setShowLogin }) => {
   const [menu, setMenu] = useState("menu");
   const [showSearch, setShowSearch] = useState(false);
@@ -12,9 +13,9 @@ const Navbar = ({ setShowLogin }) => {
   
   const dropdownRef = useRef(null);
 
-  const { getTotalCartAmount, getTotalCartItems, setToken, token, settings } = useContext(StoreContext);
+  const { getTotalCartAmount, getTotalCartItems, setToken, token, settings, userData } = useContext(StoreContext);
   const nav = useNavigate();
-  
+   
   const logout = () => {
     localStorage.removeItem("token");
     setToken("");
@@ -40,7 +41,7 @@ const Navbar = ({ setShowLogin }) => {
   return (
     <div className="navbar">
       <Link to={"/"}>
-        <img src={assets.logo} alt="" className="logo" />
+        <img src={assets.logo} alt="Meles Fastfood" className="logo" />
       </Link>
       <ul className="navbar-menu">
         <Link

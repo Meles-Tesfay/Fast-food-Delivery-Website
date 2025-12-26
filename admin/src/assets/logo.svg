@@ -18,29 +18,48 @@
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
+
+    <!-- Glossy Reflection Effect -->
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:white;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:white;stop-opacity:0" />
+    </linearGradient>
   </defs>
 
-  <!-- ICON: Dynamic Stylized Cloche with Speed Wings -->
+  <!-- ICON: Stylized Burger with Speed Lines -->
   <g transform="translate(10, 10)" filter="url(#premiumShadow)">
-    <path d="M5 25 Q15 25 25 35" fill="none" stroke="url(#premiumGradient)" stroke-width="5" stroke-linecap="round" />
-    <path d="M2 35 Q12 35 22 45" fill="none" stroke="url(#premiumGradient)" stroke-width="4" stroke-linecap="round" opacity="0.7" />
-    <path d="M8 45 Q18 45 28 55" fill="none" stroke="url(#premiumGradient)" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+    <!-- Speed Lines (Motion) -->
+    <path d="M0 30 L20 30" stroke="url(#premiumGradient)" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    <path d="M5 40 L15 40" stroke="url(#premiumGradient)" stroke-width="4" stroke-linecap="round" opacity="0.4" />
 
-    <path d="M25 45 C25 20, 65 20, 65 45" fill="url(#premiumGradient)" />
-    <rect x="20" y="45" width="50" height="6" rx="3" fill="url(#premiumGradient)" />
-    <circle cx="45" cy="22" r="5" fill="url(#premiumGradient)" />
-    <path d="M35 30 Q45 25 55 30" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+    <!-- Burger Group -->
+    <g transform="translate(25, 10)">
+      <!-- Top Bun -->
+      <path d="M5 20 Q25 -5 45 20" fill="url(#premiumGradient)" />
+      <!-- Lettuce/Cheese Waves -->
+      <path d="M3 24 Q13 18 25 24 T47 24" fill="none" stroke="#4a5568" stroke-width="3" stroke-linecap="round" />
+      <path d="M3 28 Q13 22 25 28 T47 28" fill="none" stroke="#ff6b35" stroke-width="3" stroke-linecap="round" />
+      <!-- Bottom Bun -->
+      <path d="M5 32 Q25 45 45 32" fill="url(#premiumGradient)" />
+      <!-- Sesame Seeds -->
+      <circle cx="15" cy="12" r="1.5" fill="white" opacity="0.8"/>
+      <circle cx="25" cy="8" r="1.5" fill="white" opacity="0.8"/>
+      <circle cx="35" cy="12" r="1.5" fill="white" opacity="0.8"/>
+    </g>
   </g>
 
   <!-- TEXT: Premium Typography -->
-  <g transform="translate(90, 45)" filter="url(#premiumShadow)">
-    <text font-family="'Inter', 'Poppins', sans-serif" font-weight="800" font-size="32" fill="url(#premiumGradient)" letter-spacing="-1">
-      Mente's
+  <g transform="translate(95, 45)" filter="url(#premiumShadow)">
+    <!-- Brand Name -->
+    <text font-family="'Inter', 'Poppins', sans-serif" font-weight="800" font-size="34" fill="url(#premiumGradient)" letter-spacing="-1">
+      Meles
     </text>
-    <text y="22" font-family="'Inter', 'Poppins', sans-serif" font-weight="600" font-size="14" fill="#1e293b" letter-spacing="4" opacity="0.9">
-      ADMIN
+    <!-- Tagline -->
+    <text y="22" font-family="'Inter', 'Poppins', sans-serif" font-weight="700" font-size="14" fill="#1e293b" letter-spacing="4" opacity="0.9">
+      FASTFOOD
     </text>
   </g>
   
-  <circle cx="235" cy="45" r="4" fill="url(#premiumGradient)" />
+  <!-- Stylized Accent Dot -->
+  <circle cx="240" cy="45" r="4" fill="url(#premiumGradient)" />
 </svg>

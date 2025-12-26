@@ -1,25 +1,25 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Quicksand:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 /* ========================================= */
 /* MODERN DESIGN SYSTEM - CSS VARIABLES */
 /* ========================================= */
 :root {
-  /* Primary Colors - Vibrant Orange/Red Gradient */
-  --primary-gradient: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
-  --primary-color: #ff6b35;
-  --primary-dark: #e55a2b;
-  --primary-light: #ff8c61;
+  /* Primary Colors - Deep Burgundy & Golden Yellow (Food-themed) */
+  --primary-gradient: linear-gradient(135deg, #8B1538 0%, #FFB800 100%);
+  --primary-color: #8B1538;
+  --primary-dark: #6B0F2A;
+  --primary-light: #A91D47;
 
-  /* Secondary Colors - Deep Blue/Purple */
-  --secondary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  --secondary-color: #667eea;
-  --secondary-dark: #5568d3;
+  /* Secondary Colors - Warm Earth Tones */
+  --secondary-gradient: linear-gradient(135deg, #D2691E 0%, #FF8C42 100%);
+  --secondary-color: #D2691E;
+  --secondary-dark: #B8541A;
 
   /* Accent Colors */
-  --accent-color: #f7931e;
+  --accent-color: #FFB800;
   --success-color: #10b981;
-  --warning-color: #f59e0b;
-  --error-color: #ef4444;
+  --warning-color: #FF8C42;
+  --error-color: #DC2626;
 
   /* Neutral Colors */
   --text-primary: #1a202c;
@@ -70,7 +70,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Quicksand', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 html {
@@ -81,7 +81,7 @@ html {
 
 body {
   min-height: 100vh;
-  background: linear-gradient(to bottom, #ffffff 0%, #f7fafc 100%);
+  background: linear-gradient(to bottom, #FFF8F0 0%, #FFE8D6 100%);
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;

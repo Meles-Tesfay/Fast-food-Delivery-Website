@@ -14,12 +14,12 @@ const StoreContextProvider = (props) => {
 
   const [settings, setSettings] = useState({
     phone: "+1-212-456-7890",
-    email: "contact@mentesdelivery.com",
+    email: "contact@melesfastfood.com",
     facebook: "#",
     twitter: "#",
     linkedin: "#",
     address: "123 Foodie Street, Gourmet City",
-    aboutContent: "Mente's Delivery is your favorite food delivery partner."
+    aboutContent: "Meles Fastfood - Your trusted partner for fast, delicious food delivery. Fresh ingredients, bold flavors, delivered with care."
   });
 
   const addToCart = async (itemId) => {
@@ -153,36 +153,32 @@ const StoreContextProvider = (props) => {
   };
 
   useEffect(() => {
-    async function LoadData() {
+    async function loadData() {
       setIsLoading(true);
-      setError(null); // Reset error on reload
       try {
-        // Parallelize independent fetch requests
-        const commonPromises = [
+        await Promise.all([
           fetchFoodList(),
           fetchMenuList(),
           fetchSettings()
-        ];
-
-        // Add user-specific data loading if a token exists
-        const token = localStorage.getItem("token");
-        if (token) {
-          setToken(token);
-          commonPromises.push(loadCardData(token));
-          commonPromises.push(fetchUserData(token));
-        }
-
-        // Execute all requests concurrently
-        await Promise.all(commonPromises);
+        ]);
       } catch (error) {
         console.error("Error loading initial data:", error);
-        setError("An unexpected error occurred while loading data.");
       } finally {
         setIsLoading(false);
       }
     }
-    LoadData();
+    loadData();
   }, []);
+
+  useEffect(() => {
+    if (token) {
+      fetchUserData(token);
+      loadCardData(token);
+    } else {
+      setUserData(null);
+      setCartItems({});
+    }
+  }, [token]);
 
   const contextValue = {
     food_list,

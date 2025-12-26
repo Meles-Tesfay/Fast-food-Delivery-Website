@@ -46,7 +46,7 @@
   min-width: 90px;
   aspect-ratio: 1;
   object-fit: cover;
-  border-radius: var(--radius-full);
+  border-radius: 30px 10px 30px 10px;
   transition: all var(--transition-base);
   border: 3px solid transparent;
   padding: 4px;

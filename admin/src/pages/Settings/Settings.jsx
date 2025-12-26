@@ -108,7 +108,7 @@ const Settings = ({ url }) => {
             </div>
             <div className="input-group">
               <p>Email Address</p>
-              <input onChange={onchangeHandler} value={data.email} name="email" type="email" placeholder="contact@mentesdelivery.com" />
+              <input onChange={onchangeHandler} value={data.email} name="email" type="email" placeholder="contact@melesfastfood.com" />
             </div>
           </div>
           <div className="input-group full-width">
@@ -122,31 +122,31 @@ const Settings = ({ url }) => {
           <div className="settings-grid">
             <div className="input-group">
               <p>Facebook URL</p>
-              <input onChange={onchangeHandler} value={data.facebook} name="facebook" type="text" placeholder="https://facebook.com/mentes" />
+              <input onChange={onchangeHandler} value={data.facebook} name="facebook" type="text" placeholder="https://facebook.com/melesfastfood" />
             </div>
             <div className="input-group">
               <p>Twitter (X) URL</p>
-              <input onChange={onchangeHandler} value={data.twitter} name="twitter" type="text" placeholder="https://twitter.com/mentes" />
+              <input onChange={onchangeHandler} value={data.twitter} name="twitter" type="text" placeholder="https://twitter.com/melesfastfood" />
             </div>
             <div className="input-group">
               <p>LinkedIn URL</p>
-              <input onChange={onchangeHandler} value={data.linkedin} name="linkedin" type="text" placeholder="https://linkedin.com/company/mentes" />
+              <input onChange={onchangeHandler} value={data.linkedin} name="linkedin" type="text" placeholder="https://linkedin.com/company/melesfastfood" />
             </div>
             <div className="input-group">
               <p>Instagram URL</p>
-              <input onChange={onchangeHandler} value={data.instagram} name="instagram" type="text" placeholder="https://instagram.com/mentes" />
+              <input onChange={onchangeHandler} value={data.instagram} name="instagram" type="text" placeholder="https://instagram.com/melesfastfood" />
             </div>
             <div className="input-group">
               <p>YouTube URL</p>
-              <input onChange={onchangeHandler} value={data.youtube} name="youtube" type="text" placeholder="https://youtube.com/@mentes" />
+              <input onChange={onchangeHandler} value={data.youtube} name="youtube" type="text" placeholder="https://youtube.com/@melesfastfood" />
             </div>
             <div className="input-group">
               <p>TikTok URL</p>
-              <input onChange={onchangeHandler} value={data.tiktok} name="tiktok" type="text" placeholder="https://tiktok.com/@mentes" />
+              <input onChange={onchangeHandler} value={data.tiktok} name="tiktok" type="text" placeholder="https://tiktok.com/@melesfastfood" />
             </div>
             <div className="input-group">
               <p>Telegram URL</p>
-              <input onChange={onchangeHandler} value={data.telegram} name="telegram" type="text" placeholder="https://t.me/mentes" />
+              <input onChange={onchangeHandler} value={data.telegram} name="telegram" type="text" placeholder="https://t.me/melesfastfood" />
             </div>
           </div>
         </div>
